@@ -3,9 +3,9 @@
 
 <head>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://googleapis.com">
+<link rel="preconnect" href="https://gstatic.com" crossorigin>
+<link href="https://googleapis.com" rel="stylesheet">
     
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,57 +14,84 @@
 
 <style>
 
+* {
+    box-sizing: border-box;
+}
+
 body {
     background-color: #434343;
     font-family: 'Inter', sans-serif;
     color: #000000;
     margin: 0;
-    padding: 35px 20px;
+    padding: 24px 16px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
 }
 
 .container {
+    width: 100%;
     max-width: 575px;
-    margin: auto;
     background-color: #FFFFFF;
-    padding: 45px;
-    box-sizing: border-box;
+    padding: 48px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
 h1 {
     font-size: 21px;
     text-align: center;
-    margin-bottom: 20px;
-    letter-spacing: 0.1px;
+    margin: 0 0 22px 0;
+    letter-spacing: 0.5px;
 }
 
 .logo {
     display: block;
-    width: 190px;
-    margin: 0 auto 20px auto;
+    width: 170px;
+    margin: 0 auto 28px auto;
+}
+
+.link-item {
+    display: block;
+    text-align: center;
+    padding: 18px 10px;
+    border-top: 1px solid #EAEAEA;
+    color: #000000;
+    text-decoration: none;
+    transition: opacity 0.15s ease, background-color 0.15s ease;
+}
+
+.link-item:last-child {
+    border-bottom: 1px solid #EAEAEA;
+}
+
+.link-item:hover {
+    background-color: #F8F8F8;
 }
 
 .link-title {
     font-size: 16px;
     font-weight: 600;
-    text-align: center;
-    margin-top: 16px;
-    margin-bottom: 5px;
+    margin-bottom: 4px;
+    display: block;
 }
 
 .description {
     font-size: 13px;
-    text-align: center;
-    line-height: 1.4;
-    margin-bottom: 6px;
+    line-height: 1.45;
+    color: #333333;
+    display: block;
 }
 
-a {
-    color: #000000;
-    text-decoration: none;
-}
-
-a:hover {
-    opacity: 0.6;
+@media (max-width: 480px) {
+    body {
+        padding: 16px 12px;
+    }
+    .container {
+        padding: 36px 24px;
+    }
 }
 
 </style>
@@ -81,43 +108,25 @@ a:hover {
 <img src="logog.png" class="logo">
 
 
-<div class="link-title">
-<a href="https://ko-fi.com/thedailybeatdrop" target="_blank">Ko-fi</a>
-</div>
+<a href="https://ko-fi.com" target="_blank" class="link-item">
+    <span class="link-title">Ko-fi</span>
+    <span class="description">Support with a one-off tip or join for unlisted DJ blend mixtapes &amp; vinyl requests.</span>
+</a>
 
-<div class="description">
-Support or join for exclusive content &amp; vinyl requests.
-</div>
+<a href="https://ebay.co.uk" target="_blank" class="link-item">
+    <span class="link-title">eBay</span>
+    <span class="description">Browse records and CDs for sale.</span>
+</a>
 
+<a href="https://instagram.com" target="_blank" class="link-item">
+    <span class="link-title">Instagram</span>
+    <span class="description">Interactive gallery of covers with links.</span>
+</a>
 
-
-<div class="link-title">
-<a href="https://www.ebay.co.uk/usr/thedailybeatdrop" target="_blank">eBay</a>
-</div>
-
-<div class="description">
-Browse records and CDs for sale.
-</div>
-
-
-
-<div class="link-title">
-<a href="https://www.instagram.com/thedailybeatdrop" target="_blank">Instagram</a>
-</div>
-
-<div class="description">
-Interactive gallery of covers with links.
-</div>
-
-
-
-<div class="link-title">
-<a href="https://www.youtube.com/@thedailybeatdrop" target="_blank">YouTube</a>
-</div>
-
-<div class="description">
-Playlists and latest additions to the channel.
-</div>
+<a href="https://youtube.com" target="_blank" class="link-item">
+    <span class="link-title">YouTube</span>
+    <span class="description">Playlists and latest additions to the channel.</span>
+</a>
 
 
 </div>
