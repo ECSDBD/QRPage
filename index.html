@@ -1,147 +1,101 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>The Daily Beat Drop</title>
-
-<style>
-
-body {
-    background-color: #434343;
-    font-family: 'Inter', sans-serif;
-    color: #000000;
-    margin: 0;
-    padding: 35px 20px;
-}
-
-.container {
-    max-width: 575px;
-    margin: auto;
-    background-color: #FFFFFF;
-    padding: 45px;
-    box-sizing: border-box;
-}
-
-h1 {
-    font-size: 21px;
-    text-align: center;
-    margin-bottom: 20px;
-    letter-spacing: 0.1px;
-}
-
-.logo {
-    display: block;
-    width: 190px;
-    margin: 0 auto 20px auto;
-}
-
-.link-title {
-    font-size: 16px;
-    font-weight: 600;
-    text-align: center;
-    margin-top: 16px;
-    margin-bottom: 5px;
-}
-
-.description {
-    font-size: 13px;
-    text-align: center;
-    line-height: 1.4;
-    margin-bottom: 6px;
-}
-
-a {
-    color: #000000;
-    text-decoration: none;
-}
-
-a:hover {
-    opacity: 0.6;
-}
-
-</style>
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Daily Beat Drop — Links</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: #111111;
+      color: #f2f2f2;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+      line-height: 1.5;
+    }
+    .container {
+      width: 100%;
+      max-width: 440px;
+      text-align: center;
+    }
+    .logo {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      margin-bottom: 16px;
+      border: 2px solid #2e2e2e;
+    }
+    h1 {
+      font-size: 1.35rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .tagline {
+      font-size: 0.9rem;
+      color: #a3a3a3;
+      margin-bottom: 28px;
+    }
+    .link-card {
+      display: block;
+      background-color: #1c1c1c;
+      border: 1px solid #2e2e2e;
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin-bottom: 14px;
+      text-decoration: none;
+      color: #ffffff;
+      text-align: left;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .link-card:hover {
+      border-color: #ffffff;
+      background-color: #242424;
+    }
+    .link-card.featured {
+      border-color: #e5e5e5;
+      background-color: #222222;
+    }
+    .link-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      display: block;
+      margin-bottom: 3px;
+    }
+    .link-desc {
+      font-size: 0.85rem;
+      color: #b5b5b5;
+      display: block;
+    }
+  </style>
 </head>
-
-
 <body>
+  <div class="container">
+    <img src="logog.png" alt="The Daily Beat Drop" class="logo" />
+    <h1>The Daily Beat Drop</h1>
+    <p class="tagline">80s &amp; 90s Hip-Hop Vinyl Archive • Mon–Fri at 19:15 UK</p>
 
-<div class="container">
+    <a href="https://ko-fi.com" class="link-card featured" target="_blank" rel="noopener">
+      <span class="link-title">Ko-fi — Support &amp; Blend Mixtapes</span>
+      <span class="link-desc">Drop a one-off tip or join for unlisted DJ blends, vinyl requests &amp; eBay discounts.</span>
+    </a>
 
-<h1>THE DAILY BEAT DROP</h1>
+    <a href="https://ebay.co.uk" class="link-card" target="_blank" rel="noopener">
+      <span class="link-title">eBay — Records &amp; CDs For Sale</span>
+      <span class="link-desc">Browse spare vinyl, 12" singles, and CDs from our crates.</span>
+    </a>
 
-<img src="logog.png" class="logo">
+    <a href="https://youtube.com" class="link-card" target="_blank" rel="noopener">
+      <span class="link-title">YouTube — Full Vinyl Archive</span>
+      <span class="link-desc">Uploads Monday–Friday at 19:15 UK time, organized by decade, region &amp; instrumentals.</span>
+    </a>
 
-
-<div class="link-title">
-<a href="https://ko-fi.com/thedailybeatdrop" target="_blank">Ko-fi</a>
-</div>
-
-<div class="description">
-Support with a subscription or one-off payment.
-</div>
-
-
-
-<div class="link-title">
-<a href="https://www.paypal.com/paypalme/TheDBD" target="_blank">PayPal</a>
-</div>
-
-<div class="description">
-Add to the archive with a donation.
-</div>
-
-
-
-<div class="link-title">
-<a href="https://www.patreon.com/thedailybeatdrop" target="_blank">Patreon</a>
-</div>
-
-<div class="description">
-Join as a member and help the channel.
-</div>
-
-
-
-<div class="link-title">
-<a href="https://www.ebay.co.uk/usr/thedailybeatdrop" target="_blank">eBay</a>
-</div>
-
-<div class="description">
-Browse records and CDs for sale.
-</div>
-
-
-
-<div class="link-title">
-<a href="https://www.instagram.com/thedailybeatdrop" target="_blank">Instagram</a>
-</div>
-
-<div class="description">
-Interactive gallery of covers with links.
-</div>
-
-
-
-<div class="link-title">
-<a href="https://www.youtube.com/@thedailybeatdrop" target="_blank">YouTube</a>
-</div>
-
-<div class="description">
-Playlists and latest additions to the channel.
-</div>
-
-
-</div>
-
+    <a href="https://instagram.com" class="link-card" target="_blank" rel="noopener">
+      <span class="link-title">Instagram — Sleeve Gallery</span>
+      <span class="link-desc">Cover art and pressing highlights from the collection.</span>
+    </a>
+  </div>
 </body>
-
 </html>
